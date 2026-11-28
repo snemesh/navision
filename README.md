@@ -3,7 +3,7 @@
   <img src="shots/banner-light.webp" alt="Navision: Ubuntu, run by AI">
 </picture>
 
-**[Navision website](https://snemesh.github.io/navision/)** · [Install on Ubuntu](#install-on-ubuntu) · [Remote Navision for Mac](#remote-navision-for-mac) · [All builds](https://github.com/snemesh/navision/releases) · [Українською](#українською) · [Po slovensky](#po-slovensky)
+**[Navision website](https://snemesh.github.io/navision/)** · [Install on Ubuntu](#install-on-ubuntu) · [Remote Navision for Mac](#remote-navision-for-mac) · [All builds](https://github.com/snemesh/navision/releases) · [Source code](https://github.com/snemesh/navision-source) · [Українською](#українською) · [Po slovensky](#po-slovensky)
 
 > **Beta 1, the first public beta.** Some things may not work yet. If something breaks,
 > [tell us in issues](https://github.com/snemesh/navision/issues).
