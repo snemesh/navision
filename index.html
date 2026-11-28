@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Navision</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Navision, first public beta: Ubuntu run by AI. An assistant on your own Claude Code or Codex subscription. One-command install and Remote Navision for Mac.">
+<meta name="description" content="Navision, first public beta: Ubuntu run by AI. An assistant on your own Claude Code or Codex subscription. One-command install and Remote Navision for Mac. Source available under the Functional Source License.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath fill=%27%237C5CFF%27 d=%27M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -247,6 +247,9 @@ footer{padding-block:144px calc(32px + env(safe-area-inset-bottom,0px))}
 .col h4{margin:0 0 4px;font:500 11px/14px var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--text3)}
 .col a{font-size:14.5px;color:var(--text2);text-decoration:none;width:fit-content}
 .col a:hover{color:var(--text)}
+.foot .legal{font-size:13px;line-height:1.6;color:var(--text2);max-width:62em}
+.foot .legal a{color:var(--ink);text-decoration:none;font-weight:500}
+.foot .legal a:hover{text-decoration:underline}
 .foot .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--text3)}
 </style>
 <body>
@@ -413,8 +416,9 @@ footer{padding-block:144px calc(32px + env(safe-area-inset-bottom,0px))}
         </div>
         <nav class="col" aria-label="Product" data-tl="fo_prod"><h4 data-t="fo_prod">Product</h4><a href="#assistant" data-t="n_assist">Assistant</a><a href="#features" data-t="n_feat">Features</a><a href="#remote">Remote Navision</a><a href="#download" data-t="n_dl">Download</a></nav>
         <nav class="col" aria-label="Install" data-tl="fo_inst"><h4 data-t="fo_inst">Install</h4><a href="https://github.com/snemesh/navision#install-on-ubuntu">Ubuntu</a><a href="https://github.com/snemesh/navision#remote-navision-for-mac">Remote Navision</a><a href="https://github.com/snemesh/navision#offline" data-t="fo_off">Offline</a><a href="https://github.com/snemesh/navision#uninstall" data-t="fo_rm">Uninstall</a></nav>
-        <nav class="col" aria-label="Project" data-tl="fo_proj"><h4 data-t="fo_proj">Project</h4><a href="https://github.com/snemesh/navision">GitHub</a><a href="https://github.com/snemesh/navision/releases" data-t="fo_rel">All builds</a><a href="https://github.com/snemesh/navision/issues" data-t="fo_bug">Report a bug</a></nav>
+        <nav class="col" aria-label="Project" data-tl="fo_proj"><h4 data-t="fo_proj">Project</h4><a href="https://github.com/snemesh/navision">GitHub</a><a href="https://github.com/snemesh/navision-source" data-t="fo_src">Source code</a><a href="https://github.com/snemesh/navision/releases" data-t="fo_rel">All builds</a><a href="https://github.com/snemesh/navision/issues" data-t="fo_bug">Report a bug</a></nav>
       </div>
+      <p class="legal" data-t="fo_lic"><a href="https://github.com/snemesh/navision-source">Source code</a> of Navision is public as Fair Source, not open source: under the <a href="https://github.com/snemesh/navision-source/blob/main/LICENSE">Functional Source License</a> (FSL-1.1-ALv2) you may use it, read it and change it for any purpose except a competing commercial product or service. Two years after we make a version available, it also comes under the Apache License 2.0. Third-party components keep their own licences.</p>
       <div class="bottom"><span>Navision · Beta 1</span><span data-t="fo_made">Built together with Claude Code agents</span></div>
     </div>
   </div>
@@ -478,7 +482,9 @@ footer{padding-block:144px calc(32px + env(safe-area-inset-bottom,0px))}
     c2doc:'Як підключитися до сервера: <a href="https://github.com/snemesh/navision#remote-navision-for-mac">докладніше</a>',
     fo_p:"Ubuntu, якою керує AI. Перша публічна бета для Ubuntu і macOS.",
     fo_gh:"Navision на GitHub",fo_prod:"Продукт",fo_inst:"Встановлення",fo_off:"Без інтернету",fo_rm:"Видалення",
-    fo_proj:"Проєкт",fo_rel:"Усі збірки",fo_bug:"Повідомити про помилку",fo_made:"Створюється разом з агентами Claude Code"
+    fo_proj:"Проєкт",fo_rel:"Усі збірки",fo_bug:"Повідомити про помилку",fo_made:"Створюється разом з агентами Claude Code",
+    fo_src:"Вихідний код",
+    fo_lic:'<a href="https://github.com/snemesh/navision-source">Вихідний код</a> Navision опубліковано як Fair Source, а не open source: за <a href="https://github.com/snemesh/navision-source/blob/main/LICENSE">Functional Source License</a> (FSL-1.1-ALv2) ним можна користуватися, читати і змінювати його з будь-якою метою, крім конкурентного комерційного продукту чи послуги. Через два роки після того, як ми випустили версію, вона стає доступною і за Apache License 2.0. Сторонні компоненти зберігають власні ліцензії.'
   },
   sk:{
     title:"Navision",
@@ -533,7 +539,9 @@ footer{padding-block:144px calc(32px + env(safe-area-inset-bottom,0px))}
     c2doc:'Ako sa pripojiť k serveru: <a href="https://github.com/snemesh/navision#remote-navision-for-mac">podrobnosti</a>',
     fo_p:"Ubuntu, ktoré riadi AI. Prvá verejná beta pre Ubuntu a macOS.",
     fo_gh:"Navision na GitHube",fo_prod:"Produkt",fo_inst:"Inštalácia",fo_off:"Bez internetu",fo_rm:"Odinštalovanie",
-    fo_proj:"Projekt",fo_rel:"Všetky zostavenia",fo_bug:"Nahlásiť chybu",fo_made:"Vzniká spolu s agentmi Claude Code"
+    fo_proj:"Projekt",fo_rel:"Všetky zostavenia",fo_bug:"Nahlásiť chybu",fo_made:"Vzniká spolu s agentmi Claude Code",
+    fo_src:"Zdrojový kód",
+    fo_lic:'<a href="https://github.com/snemesh/navision-source">Zdrojový kód</a> Navision je zverejnený ako Fair Source, nie open source: podľa <a href="https://github.com/snemesh/navision-source/blob/main/LICENSE">Functional Source License</a> (FSL-1.1-ALv2) ho môžete používať, čítať a upravovať na akýkoľvek účel okrem konkurenčného komerčného produktu alebo služby. Dva roky po tom, čo verziu sprístupníme, je dostupná aj pod Apache License 2.0. Komponenty tretích strán si ponechávajú vlastné licencie.'
   }};
   var en={title:document.title,copy:"Copy",copied:"Copied",picked:"Selected"},cur="en";
   /* Sizes of the downloads are never written by hand (#2266): the builds are published apart

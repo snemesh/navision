@@ -10,8 +10,9 @@
 
 Navision is a desktop for Ubuntu with its own Wayland compositor. An assistant on your own
 Claude Code or Codex subscription writes code and runs the system: "install Docker", "what
-is loading the server", "fix the test". This repository holds the website and ready builds.
-CI builds them from changes that passed every check.
+is loading the server", "fix the test". This repository holds the website and ready builds;
+the source code is in [snemesh/navision-source](https://github.com/snemesh/navision-source). CI builds them from changes that
+passed every check.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shots/desk-dark.webp">
@@ -68,7 +69,8 @@ interface: the Dock, windows, menus and animations respond instantly, even over 
    Security, or run
    `xattr -dr com.apple.quarantine "/Applications/Remote Navision.app"`.
 2. Install Navision on the server with the same command as [above](#install-on-ubuntu)
-   (the app's Deploy button builds the server from source, which is not public yet).
+   (the app's Deploy button does not work for you yet: in the published builds it takes the
+   server's source from a private repository).
 3. Sign in to the server with an SSH key, no password (`ssh-copy-id user@server`), and open
    UDP ports 60100–60199 on it.
 
@@ -87,16 +89,31 @@ The interface of Navision itself is in Russian for now; the screenshots show it 
 
 <img src="shots/brain-light.webp" alt="The Assistant window: projects on the left, an answer with links to a screen recording">
 
-## Terms
+## Source and licence
 
-Navision comes under the [Functional Source License 1.1, Apache 2.0 future license](LICENSE)
-(SPDX `FSL-1.1-ALv2`). You may use, modify and redistribute it for any purpose other than a
-competing use: offering it to others in a commercial product or service that substitutes for
-it or does substantially the same. Two years after a version is released it is also available
-under the Apache License 2.0, without that limit. Its source code is not published yet.
-The open-source software the builds are made of keeps its own licences, listed in
+Navision is Fair Source, not open source. Its code is public at
+[snemesh/navision-source](https://github.com/snemesh/navision-source) under the
+[Functional Source License 1.1, ALv2 Future License](LICENSE) (SPDX `FSL-1.1-ALv2`):
+
+- **You may** use, copy, modify and redistribute it for any purpose other than a competing
+  use. Your own internal use, non-commercial education and research are named in the licence.
+- **You may not** make it available to others in a commercial product or service that
+  substitutes for Navision, substitutes for any other product or service we offer using
+  Navision that exists when we make that version available, or offers the same or
+  substantially similar functionality.
+- **Two years after we make a version available**, that version also comes under the
+  Apache License 2.0, without that limit.
+
+This is a summary; the [licence text](LICENSE) is what counts. Navision comes as is, without
+warranty, and the licence gives no right to the Navision name beyond saying where the
+software comes from. We have not yet checked that the public source builds outside our own
+build server.
+
+Third-party components keep their own licences, listed in
 `licenses/THIRD-PARTY-LICENSES.txt` of the archive and in the Mac app's
-`Contents/Resources/licenses`.
+`Contents/Resources/licenses`. Claude Code, Codex and the other agents are their makers'
+products under their makers' terms: you bring your own subscription, and Navision is not
+affiliated with or endorsed by them.
 
 ## Українською
 
@@ -110,6 +127,11 @@ curl -fsSL https://github.com/snemesh/navision/releases/download/latest-main/ins
 Клієнт для Mac: [RemoteNavision.dmg](https://github.com/snemesh/navision/releases/download/remote-navision-latest/RemoteNavision.dmg).
 Докладніше — на [сайті](https://snemesh.github.io/navision/?lang=uk).
 
+[Вихідний код](https://github.com/snemesh/navision-source) опубліковано як Fair Source, а не open source, за ліцензією
+[FSL-1.1-ALv2](LICENSE): ним можна користуватися і змінювати його з будь-якою метою, крім
+конкурентного комерційного продукту чи послуги; через два роки після випуску кожна версія
+стає доступною і за Apache License 2.0.
+
 ## Po slovensky
 
 **Beta 1, prvá verejná beta.** Navision je pracovné prostredie pre Ubuntu 26.04 (x86_64),
@@ -121,5 +143,10 @@ curl -fsSL https://github.com/snemesh/navision/releases/download/latest-main/ins
 
 Klient pre Mac: [RemoteNavision.dmg](https://github.com/snemesh/navision/releases/download/remote-navision-latest/RemoteNavision.dmg).
 Viac na [webe](https://snemesh.github.io/navision/?lang=sk).
+
+[Zdrojový kód](https://github.com/snemesh/navision-source) je zverejnený ako Fair Source, nie open source, pod licenciou
+[FSL-1.1-ALv2](LICENSE): môžete ho používať a upravovať na akýkoľvek účel okrem konkurenčného
+komerčného produktu alebo služby; dva roky po sprístupnení je každá verzia dostupná aj pod
+Apache License 2.0.
 
 Found a bug? [Open an issue](https://github.com/snemesh/navision/issues).
